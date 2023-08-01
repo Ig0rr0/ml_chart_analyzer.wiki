@@ -8,9 +8,9 @@
 #define LCD_CONTROL_PORT PORTB
 #define LCD_CONTROL_DDR  DDRB
 
-#define LCD_RS_PIN       PB0
+#define LCD_RS_PIN       PC3
 #define LCD_RW_PIN       PC2
-#define LCD_E_PIN        PB2
+#define LCD_E_PIN        PB0
 #define LCD_DB4_PIN      PC4
 #define LCD_DB5_PIN      PC5
 #define LCD_DB6_PIN      PC6
